@@ -2,10 +2,10 @@
 
 class DBGestionLibros{
 
-    private $servidor = 'localhost';
-    private $dataBase = 'db_libros';
-    private $user = 'root';
-    private $password = '';
+    private $servidor = 'sql107.infinityfree.com';
+    private $dataBase = 'if0_42588352_db_libros';
+    private $user = 'if0_42588352';
+    private $password = 'TdVIZKHjKXp';
 
     
 
